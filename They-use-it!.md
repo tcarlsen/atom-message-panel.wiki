@@ -9,3 +9,4 @@
 * [Helium](https://atom.io/packages/helium) by @andyfriesen
 * [language-idris](https://atom.io/packages/language-idris) by @fangel 
 * [Remote Sync](https://atom.io/packages/remote-sync) by @vslinko
+* [remote-edit](https://atom.io/packages/remote-edit) by @sveale
