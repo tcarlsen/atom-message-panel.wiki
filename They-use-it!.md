@@ -10,3 +10,4 @@
 * [language-idris](https://atom.io/packages/language-idris) by @fangel 
 * [Remote Sync](https://atom.io/packages/remote-sync) by @vslinko
 * [remote-edit](https://atom.io/packages/remote-edit) by @sveale
+* [Gitter](https://github.com/Glavin001/atom-gitter) by @glavin001
