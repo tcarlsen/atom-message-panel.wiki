@@ -1,13 +1,13 @@
-* [JSLint](https://atom.io/packages/jslint) by @tcarlsen
-* [CSSLint](https://atom.io/packages/csslint) by @tcarlsen
-* [JSON Lint](https://atom.io/packages/jsonlint) by @tcarlsen
-* [HTMLHint](https://atom.io/packages/htmlhint) by @tcarlsen
-* [go-plus](https://atom.io/packages/go-plus) by @joefitzgerald
-* [flake8](https://atom.io/packages/flake8) by @julozi
-* [Erlang Build](https://atom.io/packages/erlang-build) by @spiegela
-* [grunt-configs](https://atom.io/packages/atom-grunt-configs) by @creynders
-* [Helium](https://atom.io/packages/helium) by @andyfriesen
-* [language-idris](https://atom.io/packages/language-idris) by @fangel 
-* [Remote Sync](https://atom.io/packages/remote-sync) by @vslinko
-* [remote-edit](https://atom.io/packages/remote-edit) by @sveale
-* [Gitter](https://github.com/Glavin001/atom-gitter) by @glavin001
+* [JSLint](https://atom.io/packages/jslint) by [@tcarlsen](https://github.com/tcarlsen)
+* [CSSLint](https://atom.io/packages/csslint) by [@tcarlsen](https://github.com/tcarlsen)
+* [JSON Lint](https://atom.io/packages/jsonlint) by [@tcarlsen](https://github.com/tcarlsen)
+* [HTMLHint](https://atom.io/packages/htmlhint) by [@tcarlsen](https://github.com/tcarlsen)
+* [go-plus](https://atom.io/packages/go-plus) by [@joefitzgerald](https://github.com/joefitzgerald)
+* [flake8](https://atom.io/packages/flake8) by [@julozi](https://github.com/julozi)
+* [Erlang Build](https://atom.io/packages/erlang-build) by [@spiegela](https://github.com/spiegela)
+* [grunt-configs](https://atom.io/packages/atom-grunt-configs) by [@creynders](https://github.com/creynders)
+* [Helium](https://atom.io/packages/helium) by [@andyfriesen](https://github.com/andyfriesen)
+* [language-idris](https://atom.io/packages/language-idris) by [@fangel](https://github.com/fangel) 
+* [Remote Sync](https://atom.io/packages/remote-sync) by [@vslinko](https://github.com/vslinko)
+* [remote-edit](https://atom.io/packages/remote-edit) by [@sveale](https://github.com/sveale)
+* [Gitter](https://github.com/Glavin001/atom-gitter) by [@glavin001](https://github.com/Glavin001)
