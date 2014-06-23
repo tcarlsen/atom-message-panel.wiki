@@ -11,3 +11,5 @@
 * [Remote Sync](https://atom.io/packages/remote-sync) by [@vslinko](https://github.com/vslinko)
 * [remote-edit](https://atom.io/packages/remote-edit) by [@sveale](https://github.com/sveale)
 * [Gitter](https://github.com/Glavin001/atom-gitter) by [@glavin001](https://github.com/Glavin001)
+* [atom-package-purescript](https://github.com/darinmorrison/atom-package-purescript) by [@darinmorrison](https://github.com/darinmorrison)
+* [atom-language-purescript](https://github.com/darinmorrison/atom-language-purescript) by [@darinmorrison](https://github.com/darinmorrison)
