@@ -13,3 +13,4 @@
 * [Gitter](https://github.com/Glavin001/atom-gitter) by [@glavin001](https://github.com/Glavin001)
 * [atom-package-purescript](https://github.com/darinmorrison/atom-package-purescript) by [@darinmorrison](https://github.com/darinmorrison)
 * [atom-language-purescript](https://github.com/darinmorrison/atom-language-purescript) by [@darinmorrison](https://github.com/darinmorrison)
+* [atom-beautify](https://github.com/Glavin001/atom-beautify) by [@Glavin001](https://github.com/Glavin001)
