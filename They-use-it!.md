@@ -14,3 +14,4 @@
 * [atom-package-purescript](https://github.com/darinmorrison/atom-package-purescript) by [@darinmorrison](https://github.com/darinmorrison)
 * [atom-language-purescript](https://github.com/darinmorrison/atom-language-purescript) by [@darinmorrison](https://github.com/darinmorrison)
 * [atom-beautify](https://github.com/Glavin001/atom-beautify) by [@Glavin001](https://github.com/Glavin001)
+* [harbour-plus](https://github.com/hernad/atom-harbour-plus) by [@hernad](https://github.com/hernad)
