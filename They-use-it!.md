@@ -18,3 +18,4 @@
 * [local-history](https://github.com/Nicolab/atom-local-history) by [@Nicolab](https://github.com/Nicolab)
 * [secure-copy](https://github.com/kmorey/secure-copy) by [@kmorey](https://github.com/kmorey)
 * [makro](https://github.com/dreid93/atom-makro) by [@dreid93](https://github.com/dreid93)
+* [sourcegraph-atom](https://github.com/sourcegraph/sourcegraph-atom) by [Sourcegraph](https://sourcegraph.com/) [@srcgraph](https://twitter.com/srcgraph)
