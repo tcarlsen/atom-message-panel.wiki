@@ -16,3 +16,5 @@
 * [atom-beautify](https://github.com/Glavin001/atom-beautify) by [@Glavin001](https://github.com/Glavin001)
 * [harbour-plus](https://github.com/hernad/atom-harbour-plus) by [@hernad](https://github.com/hernad)
 * [local-history](https://github.com/Nicolab/atom-local-history) by [@Nicolab](https://github.com/Nicolab)
+* [secure-copy](https://github.com/kmorey/secure-copy) by [@kmorey](https://github.com/kmorey)
+* [makro](https://github.com/dreid93/atom-makro) by [@dreid93](https://github.com/dreid93)
