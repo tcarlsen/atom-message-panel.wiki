@@ -1,3 +1,4 @@
+* [Atom-Hack](https://github.com/steelbrain/atom-hack) by [@steelbrain](https://github.com/steelbrain)
 * [JSLint](https://atom.io/packages/jslint) by [@tcarlsen](https://github.com/tcarlsen)
 * [CSSLint](https://atom.io/packages/csslint) by [@tcarlsen](https://github.com/tcarlsen)
 * [JSON Lint](https://atom.io/packages/jsonlint) by [@tcarlsen](https://github.com/tcarlsen)
