@@ -21,3 +21,8 @@
 * [secure-copy](https://github.com/kmorey/secure-copy) by [@kmorey](https://github.com/kmorey)
 * [makro](https://github.com/dreid93/atom-makro) by [@dreid93](https://github.com/dreid93)
 * [sourcegraph-atom](https://github.com/sourcegraph/sourcegraph-atom) by [Sourcegraph](https://sourcegraph.com/) [@srcgraph](https://twitter.com/srcgraph)
+* [rhino-python](https://github.com/mcneel/rhino-python) [@mcneel](https://github.com/mcneel)
+* [PHP Server](https://github.com/leijou/php-server) [@leijou](https://github.com/leijou)
+* [atom-haxe](https://github.com/snowkit/atom-haxe) [@snowkit](https://github.com/snowkit)
+* [atom-flow](https://github.com/snowkit/atom-flow) [@snowkit](https://github.com/snowkit)
+* [composer](https://github.com/zimme/atom-composer) [@zimme](https://github.com/zimme)
