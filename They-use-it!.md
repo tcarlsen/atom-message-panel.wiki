@@ -5,7 +5,6 @@
 1. [atom-language-purescript](https://github.com/darinmorrison/atom-language-purescript) by [@darinmorrison](https://github.com/darinmorrison)
 1. [Atom-TypeScript](https://github.com/TypeStrong/atom-typescript) by [@basarat](https://github.com/basarat)
 1. [autocomplete-plus-python-jedi](https://github.com/tinloaf/autocomplete-plus-python-jedi) by [@tinloaf](https://github.com/tinloaf)
-1. [composer](https://github.com/zimme/atom-composer) [@zimme](https://github.com/zimme)
 1. [CSSLint](https://atom.io/packages/csslint) by [@tcarlsen](https://github.com/tcarlsen)
 1. [Erlang Build](https://atom.io/packages/erlang-build) by [@spiegela](https://github.com/spiegela)
 1. [flake8](https://atom.io/packages/flake8) by [@julozi](https://github.com/julozi)
