@@ -1,6 +1,5 @@
 1. [atom-beautify](https://github.com/Glavin001/atom-beautify) by [@Glavin001](https://github.com/Glavin001)
 1. [atom-flow](https://github.com/snowkit/atom-flow) [@snowkit](https://github.com/snowkit)
-1. [Atom-Hack](https://github.com/steelbrain/atom-hack) by [@steelbrain](https://github.com/steelbrain)
 1. [atom-haxe](https://github.com/snowkit/atom-haxe) [@snowkit](https://github.com/snowkit)
 1. [atom-language-purescript](https://github.com/darinmorrison/atom-language-purescript) by [@darinmorrison](https://github.com/darinmorrison)
 1. [Atom-TypeScript](https://github.com/TypeStrong/atom-typescript) by [@basarat](https://github.com/basarat)
