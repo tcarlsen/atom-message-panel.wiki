@@ -28,3 +28,5 @@
 1. [rhino-python](https://github.com/mcneel/rhino-python) [@mcneel](https://github.com/mcneel)
 1. [secure-copy](https://github.com/kmorey/secure-copy) by [@kmorey](https://github.com/kmorey)
 1. [sourcegraph-atom](https://github.com/sourcegraph/sourcegraph-atom) by [Sourcegraph](https://sourcegraph.com/) [@srcgraph](https://twitter.com/srcgraph)
+1. [language-anubis](https://github.com/grz0zrg/language-anubis) by [@grz0zrg](https://github.com/grz0zrg) 
+1. [tools-povray](https://github.com/grz0zrg/tools-povray) by [@grz0zrg](https://github.com/grz0zrg)
