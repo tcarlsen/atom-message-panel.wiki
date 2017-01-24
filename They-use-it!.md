@@ -8,7 +8,6 @@
 1. [Erlang Build](https://atom.io/packages/erlang-build) by [@spiegela](https://github.com/spiegela)
 1. [flake8](https://atom.io/packages/flake8) by [@julozi](https://github.com/julozi)
 1. [Gitter](https://github.com/Glavin001/atom-gitter) by [@glavin001](https://github.com/Glavin001)
-1. [go-plus](https://atom.io/packages/go-plus) by [@joefitzgerald](https://github.com/joefitzgerald)
 1. [grunt-configs](https://atom.io/packages/atom-grunt-configs) by [@creynders](https://github.com/creynders)
 1. [harbour-plus](https://github.com/hernad/atom-harbour-plus) by [@hernad](https://github.com/hernad)
 1. [Helium](https://atom.io/packages/helium) by [@andyfriesen](https://github.com/andyfriesen)
